@@ -2,4 +2,5 @@ List Makanan yang dijual :
 1. Nasi Bakar
 2. Mie Goreng
 3. Ayam Bakar
-4. Bakmie
+4. Ayam Goreng
+5. Soto Mei
